@@ -1,0 +1,586 @@
+{
+"spider": "https://52xiaobai.cn/xiaobai.jpg",
+    "logo": "https://52xiaobai.cn/123.jpg",
+    "wallpaper": "https://imgs.catvod.com",
+    "lives": [
+        {
+            "name": "群友提供",
+            "type": 0,
+            "url": "http://wangziduoqing.com/yuan/zb.txt"
+        },
+        {
+            "name": "电视直播(github)",
+            "type": 0,
+            "url": "https://52xiaobai.cn/ceshi/zb.php"
+        },
+        {
+            "name": "应该能看吧？",
+            "type": 0,
+            "url": "http://wangziduoqing.com/yuan/zb.txt"
+        }
+    ],
+    "sites": [
+        {
+            "title": "豆瓣[官]",
+            "lang": "dr2",
+            "indexs": 1,
+            "key": "drpy2_豆瓣[官]",
+            "name": "小白线路—豆瓣推荐",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/js/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "https://52xiaobai.cn/ceshi/js/drpy.js"
+        },
+        {
+            "key": "腾讯视频",
+            "name": "腾讯｜视频",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/js/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "playable": 1,
+            "ext": "https://mpimg.cn/down.php/aa9f82ccd909984f3d3dd33d16f2920c.js"
+        },
+        {
+            "key": "mg",
+            "name": "芒果｜视频",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/js/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "playable": 1,
+            "ext": "https://mpimg.cn/down.php/c84f5dc4032b491daaa98f8b7c157c25.js"
+        },
+        {
+            "key": "优酷视频",
+            "name": "优酷｜视频",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/js/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "playable": 1,
+            "ext": "https://52xiaobai.cn/ceshi/js/yk.js"
+        },
+        {
+            "key": "华数",
+            "name": "华数｜视频",
+            "type": 3,
+            "api": "https://pan.vron.cn/down.php/10b39f7bc2521aea8a4a091a0d86e2da.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "爱奇艺",
+            "name": "爱奇异｜视频",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/js/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "playable": 1,
+            "ext": "https://52xiaobai.cn/ceshi/js/aqy.js"
+        },
+        {
+            "key": "红果",
+            "name": "红果",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "哔哩",
+            "name": "哔哩｜视频",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/js/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "https://mpimg.cn/down.php/182882b9dba091ccccc9c09732e8bfc8.js"
+        },
+        {
+            "key": "移动",
+            "name": "移动",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "我的哔哩",
+            "name": "我的哔哩",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "10",
+            "name": "垃圾木",
+            "type": 3,
+            "api": "https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "暂时可看",
+            "name": "暂时可看",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "洛雪",
+            "name": "洛雪",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/5c0847922c8e8096eeb8687035667049.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "西瓜",
+            "name": "西瓜",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/Kp2S08TE7dpIwYVKnJWyFPfdioM6FVTw/西瓜官方（有部分 4k）.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "秒看",
+            "name": "秒看不秒看",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/82192de86986cf1d3146ecdcf3b6dc7d.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "AV",
+            "name": "AV",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/1fa2308fcccbbd9d125344104d9ca158.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "3Q",
+            "name": "布布",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/254f42dd986cccf7bec7c7f069ef5346.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "山楂",
+            "name": "山楂",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "枫叶🍁",
+            "name": "枫叶",
+            "type": 3,
+            "api": "https://fastlink.cokey.xyz/f/nZn3Cm/%E6%9E%AB%E5%8F%B6.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "七猫",
+            "name": "七猫短剧",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "剧迷",
+            "name": "看客",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "小鹿",
+            "name": "小鹿",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "懂骗",
+            "name": "懂骗",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/ZYpfL0zwfl8JPrvmGZiFxSbVo2T83fWN/懂片.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "极影",
+            "name": "极影",
+            "type": 3,
+            "api": "https://fastlink.cokey.xyz/f/5lO2Fd/%E6%9E%81%E5%BD%B1.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
+        },
+        {
+            "key": "河豚",
+            "name": "河豚",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/557ba3026165030a445ab170c81c6d1f.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "歪比巴卜",
+            "name": "巴卜",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/6f7f933b02ae7a30553c474642e92347.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "playable": 1
+        },
+        {
+            "key": "咕噜",
+            "name": "咕噜",
+            "type": 3,
+            "api": "https://mpimg.cn/down.php/2542f809bfd6602273ad747965ce77f9.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "魔方",
+            "name": "魔方",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/a65c545d8b657d1eb9a7326f4ecf14a4.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "https://www.douy32mf.top"
+        },
+        {
+            "key": "盘搜",
+            "name": "盘搜",
+            "type": 4,
+            "api": "http://so.yinpai.xyz/wanpan.php?type=quark|uc|baidu|tianyi|xunlei|123",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "鬼片网",
+            "name": "鬼片网",
+            "type": 3,
+            "api": "https://fastlink.cokey.xyz/f/5EGnHd/%E9%AC%BC%E7%89%87%E7%BD%91.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "鬼片之家",
+            "name": "鬼片之家",
+            "type": 3,
+            "api": "https://fastlink.cokey.xyz/f/nL1Acm/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "独播库",
+            "name": "独播库秒播",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/js/独播库.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "jar": "https://gitee.com/lzxw66/lzxw9/raw/master/bzc0316.png"
+        },
+        {
+            "key": "新韩剧网",
+            "name": "新韩剧网资源",
+            "type": 3,
+            "api": "https://52xiaobai.cn/ceshi/py/新韩剧网.py",
+            "searchable": 1,
+            "quickSearch": 0,
+            "filterable": 0,
+            "changeable": 0,
+            "playable": 1,
+            "jar": "https://gitee.com/lzxw66/lzxw9/raw/master/bzc0316.png"
+        },
+        {
+            "key": "hipy_js_天龙影院",
+            "name": "天龙影院",
+            "type": 3,
+            "api": "http://smyyyry.vipkbt.fun/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "http://smyyyry.vipkbt.fun/drpy_js/天龙影院.js",
+            "jar": "http://smyyyry.vipkbt.fun/jar/feimao.jar;md5;ceda5421cdce5fad2a2f6d8c71ae4311"
+        },
+        {
+            "key": "hipy_js_一曲肝肠断",
+            "name": "戏曲",
+            "type": 3,
+            "api": "http://smyyyry.vipkbt.fun/drpy_libs/drpy2.min.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "http://smyyyry.vipkbt.fun/drpy_js/一曲肝肠断.js",
+            "jar": "http://smyyyry.vipkbt.fun/jar/feimao.jar;md5;ceda5421cdce5fad2a2f6d8c71ae4311"
+        },
+        {
+            "key": "金牌影院",
+            "name": "金牌影院",
+            "type": 3,
+            "api": "https://fastlink.cokey.xyz/f/AGJeHm/%E9%87%91%E7%89%8C%E5%BD%B1%E9%99%A2.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 0,
+            "playable": 1
+        },
+        {
+            "key": "xunchuan",
+            "name": "寻川",
+            "type": 3,
+            "api": "",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "",
+            "jar": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260507/DBD6/fish05071953.php;md5;222c11f544261947066d662f0efa67f2"
+        },
+        {
+            "key": "zhiyu",
+            "name": "知予",
+            "type": 3,
+            "api": "",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "",
+            "jar": "https://tc-new.z.wiki/autoupload/iYHTWVx6T8RrCmqdGD6MOdiO_OyvX7mIgxFBfDMDErs/20260507/DBD6/fish05071953.php;md5;222c11f544261947066d662f0efa67f2"
+        },
+        {
+            "key": "muci",
+            "name": "沐辞",
+            "type": 3,
+            "api": "",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1,
+            "ext": "",
+            "jar": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Faee63b8d-eb57-4e75-a834-66f34fa318f1.php;md5;222c11f544261947066d662f0efa67f2"
+        },
+        {
+            "key": "测试",
+            "name": "哔哩(测试)",
+            "type": 3,
+            "api": "https://meow.668yun.top/api/s/unDwdM3nZBachMqnrGmG3bQDcvsubkpb/哔哩影视.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "naifei",
+            "name": "奈飞线路",
+            "type": 3,
+            "api": "http://52xiaobai.cn/ceshi/py/nf.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "playable": 1
+        },
+        {
+            "key": "新瓜子影视",
+            "name": "踏天苍穹4k❤️聚子",
+            "type": 3,
+            "api": "http://8.148.229.212:802/4k踏天s1/lib/云子.py",
+            "jar": "http://8.148.229.212:802/4k踏天s1/jar/yunh0716.jar",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
+            "key": "山楂",
+            "name": "踏天苍穹4k❤️楂",
+            "type": 3,
+            "api": "http://8.148.229.212:802/4k踏天s1/lib/山楂影视.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "filterable": 1
+        },
+        {
+            "key": "4k-av",
+            "name": "踏天苍穹4k❤️电信",
+            "type": 3,
+            "api": "http://8.148.229.212:802/4k踏天s1/lib/21.py"
+        },
+        {
+            "key": "聚合短剧",
+            "name": "✨┃聚合┃短剧",
+            "jar": "http://183.131.83.37:40782/mob/spider.jar",
+            "type": 3,
+            "api": "https://yydsys.top/duo/js/聚合短剧.js"
+        },
+        {
+            "key": "xbky",
+            "name": "快映",
+            "type": 4,
+            "api": "http://8088880.xyz:8080/video/xbky?token=fa94fe589744702e",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 0
+        },
+        {
+            "key": "superframe",
+            "name": "超帧设置(手机够呛4K,电视不配补帧超帧)",
+            "jar": "https://fastlink.cokey.xyz/f/17vnS5/Anime4K%E8%B6%85%E5%B8%A7.jar",
+            "type": 3,
+            "api": "csp_SuperframeSpider"
+        },
+        {
+            "key": "ai弹幕",
+            "name": "AI弹幕",
+            "type": 3,
+            "api": "csp_SecureDanmu",
+            "jar": "https://wp.kayyw.com/f/mLbwU9/danmu.jar",
+            "ext": {
+                "apiUrls": [
+                    "https://dm.660505.xyz:8443/a123456",
+                    "https://danmu.qianting168.com/456765847636987622146901",
+                    "https://danmu.0000996.xyz/",
+                    "https://dm.199333.xyz/dm",
+                    "https://logvardm.278612356.xyz/steven",
+                    "https://88920.dpdns.org"
+                ]
+            }
+        },
+        {
+            "key": "push_agent",
+            "name": "UC盘",
+            "type": 3,
+            "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
+            "ext": {
+                "mode": "uc,quark,fj,lz,yd"
+            }
+        }
+    ],
+    "parses": [
+        {
+            "name": "聚合解析",
+            "type": 1,
+            "url": "https://api.52xiaobai.cn/api/parse.php?token=dc496c5ae26fea71674fec48a33f58ef&url="
+        }
+    ],
+    "flags": [
+        "youku",
+        "qq",
+        "iqiyi"
+    ],
+    "hosts": []
+}
